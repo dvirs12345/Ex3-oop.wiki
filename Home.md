@@ -8,6 +8,17 @@ robotic forces alone.
 
 To start your journey here are some of the screens you will encounter:
 
+In this screen you need to pick one of the 24 (0-23) feeding grounds for your robots. note that different feeding ground will have different numbers of robots and food.
+
+<img width="569" alt="ui1" src="https://user-images.githubusercontent.com/47932261/72756285-66621c00-3bd5-11ea-8e1b-215a68e4d2d9.png">
+
+In this screen you need to pick which mode you would like to play. one again, we recommend the manual mode. note that in the manual mode you need to click the robot you would like to move and then click an adjacent node for it to go to:
+
+<img width="196" alt="ui2" src="https://user-images.githubusercontent.com/47932261/72756607-67477d80-3bd6-11ea-80dd-b101a2930879.png">
+
+In the next and final screen you will see, at the end of the game your score:
+
+<img width="198" alt="ui3" src="https://user-images.githubusercontent.com/47932261/72756669-9eb62a00-3bd6-11ea-9289-0cb240161111.png">
 
 This is a picture example of what you are going up against: 
 
