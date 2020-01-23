@@ -31,3 +31,8 @@ note that all activity of the robots occurs on the Ariel University campus, wher
 
 This is an example of that:
 ![kml run](https://user-images.githubusercontent.com/26343733/72751922-8ab7fb80-3bc9-11ea-8e6c-ce41cbb78b42.png) 
+
+A new option added recently is to try to beat each of our 11 stages by collecting the right number of fruits with the right number of moves of your robots.
+In this mode you will activate our algorithm that will help you get to victory! We made the as efficient as possible.
+
+GOOD LUCK! 
